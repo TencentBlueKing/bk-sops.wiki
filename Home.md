@@ -41,15 +41,26 @@
 腾讯蓝鲸体系产品架构图-社区版  
 ![](https://github.com/Tencent/bk-sops/blob/master/docs/wiki/img/wiki_blueking.png)
 
-说明：  
-1、腾讯蓝鲸是一个体系化产品，需要各产品整体配合使用，才能发挥最大的功能价值；  
-2、社区版中，目前开源的产品有：配置平台、PaaS平台、标准运维；  
-3、配置平台、PaaS平台可以作为原子平台单独部署使用；  
-4、标准运维必须跟整个体系配合使用。
+### 说明：
 
-开源产品链接  
-标准运维：https://github.com/Tencent/bk-sops  
-PaaS平台：https://github.com/Tencent/bk-PaaS  
-配置平台：https://github.com/Tencent/bk-cmdb  
-容器管理平台：https://github.com/Tencent/bk-bcs  
+1、腾讯蓝鲸是一个体系化产品，需要各产品整体配合使用，才能发挥最大的功能价值；
+
+2、社区版中，目前开源的产品有：配置平台、PaaS平台、标准运维、容器管理平台、CI平台；
+
+3、配置平台、PaaS平台可以作为原子平台单独部署使用；
+
+4、标准运维、故障自愈必须跟整个体系配合使用。
+
+### 开源产品链接：
+配置平台：https://github.com/Tencent/bk-cmdb
+
+PaaS平台：https://github.com/Tencent/bk-PaaS
+
+标准运维：https://github.com/Tencent/bk-sops
+
+CI平台：https://github.com/Tencent/bk-ci
+
+容器管理平台：https://github.com/Tencent/bk-bcs
+
+容器管理平台SaaS：https://github.com/Tencent/bk-bcs-saas
  
