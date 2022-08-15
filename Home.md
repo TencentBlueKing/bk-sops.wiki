@@ -36,7 +36,7 @@
 
 
 ## 腾讯蓝鲸智云
-腾讯蓝鲸智云体系由平台级产品和通用 SaaS 服务组成，平台包括管控平台、配置平台、作业平台、PaaS 平台等，通用 SaaS 包括节点管理、标准运维、日志检索、蓝鲸监控、故障自愈等，为各种云（公有云、私有云、混合云）的用户提供不同场景、不同需求的一站式技术运营解决方案。
+腾讯蓝鲸智云是腾讯对外开放的一套支持私有化部署、永久免费的运维解决方案。该体系包含CMDB管理、作业脚本执行、流程编排、日志检索、监控告警、故障自愈、微服务容器管理以及持续集成(CI)等能力，助力企业技术人员快速构建一体化运维支撑以及研发效能提升的能力，推动企业数字化转型。
 
 腾讯蓝鲸体系产品架构图-社区版  
 ![](https://github.com/Tencent/bk-sops/blob/master/docs/wiki/img/wiki_blueking.png)
@@ -61,6 +61,4 @@ PaaS平台：https://github.com/Tencent/bk-PaaS
 CI平台：https://github.com/Tencent/bk-ci
 
 容器管理平台：https://github.com/Tencent/bk-bcs
-
-容器管理平台SaaS：https://github.com/Tencent/bk-bcs-saas
  
